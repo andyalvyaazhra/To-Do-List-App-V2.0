@@ -1,10 +1,14 @@
- :root {
-            --purple: #6c63ff;
-            --teal: #00bfa6;
-            --secondaryBackground: #f0f0f0;
-            --textColor: #333333;
-            --lightGray: #f8f9fa;
-            --borderColor: #e0e0e0;
+:root {
+            --pink-primary: #ff6b9d;
+            --pink-secondary: #ff8fab;
+            --pink-accent: #ff477e;
+            --pink-light: #ffd6e5;
+            --pink-dark: #d63384;
+            --background-gradient: linear-gradient(135deg, #ffafcc 0%, #ff8fab 100%);
+            --secondaryBackground: #fff5f8;
+            --textColor: #4a4458;
+            --lightGray: #fff0f6;
+            --borderColor: #ffd6e5;
         }
         
         * {
@@ -15,7 +19,7 @@
         }
         
         body {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: var(--background-gradient);
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -32,7 +36,7 @@
         }
         
         .header-section {
-            background-color: white;
+            background: linear-gradient(to bottom, #ffffff, #fff9fb);
             border-radius: 15px;
             padding: 25px;
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
@@ -65,7 +69,7 @@
         .numbers {
             width: 80px;
             height: 80px;
-            background-color: var(--purple);
+            background-color: var(--pink-primary);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -80,12 +84,12 @@
         
         .numbers:hover {
             transform: scale(1.05);
-            box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+            box-shadow: 0 5px 15px rgba(255, 107, 157, 0.3);
         }
         
         .numbers.editing {
-            border: 3px solid var(--teal);
-            background-color: #5a52e0;
+            border: 3px solid var(--pink-accent);
+            background-color: var(--pink-dark);
         }
         
         .circle-edit-input {
@@ -119,7 +123,7 @@
         }
         
         .progress-section {
-            background-color: white;
+            background: linear-gradient(to bottom, #ffffff, #fff9fb);
             border-radius: 15px;
             padding: 25px;
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
@@ -137,7 +141,7 @@
         .progressBar {
             width: 100%;
             height: 10px;
-            background-color: var(--secondaryBackground);
+            background-color: var(--pink-light);
             border-radius: 5px;
             margin-top: 20px;
             overflow: hidden;
@@ -146,13 +150,13 @@
         .progress {
             width: 40%;
             height: 100%;
-            background-color: var(--teal);
+            background-color: var(--pink-accent);
             border-radius: 5px;
             transition: all 0.3s ease;
         }
         
         .input-section {
-            background-color: white;
+            background: linear-gradient(to bottom, #ffffff, #fff9fb);
             border-radius: 15px;
             padding: 25px;
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
@@ -161,14 +165,14 @@
         .input-wrapper {
             display: flex;
             align-items: center;
-            background-color: var(--lightGray);
+            background-color: var(--pink-light);
             border-radius: 12px;
             padding: 5px 20px;
-            border: 2px solid var(--borderColor);
+            border: 2px solid var(--pink-secondary);
         }
         
         .input-wrapper i {
-            color: #777;
+            color: var(--pink-accent);
             margin-right: 15px;
             font-size: 18px;
         }
@@ -190,7 +194,7 @@
         }
         
         .tasks-section {
-            background-color: white;
+            background: linear-gradient(to bottom, #ffffff, #fff9fb);
             border-radius: 15px;
             padding: 0;
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
@@ -215,6 +219,15 @@
         
         .task-item:last-child {
             border-bottom: none;
+        }
+        
+        .task-item:hover {
+            background-color: var(--pink-light);
+            border-radius: 8px;
+            padding-left: 10px;
+            padding-right: 10px;
+            margin: 4px 0;
+            transform: translateX(5px);
         }
         
         .checkbox-container {
@@ -245,8 +258,8 @@
         }
         
         .checkbox-input:checked ~ .checkmark {
-            background-color: var(--purple);
-            border-color: var(--purple);
+            background-color: var(--pink-primary);
+            border-color: var(--pink-primary);
         }
         
         .checkmark:after {
@@ -263,7 +276,7 @@
         }
         
         .checkmark:hover {
-            border-color: var(--purple);
+            border-color: var(--pink-primary);
             transform: scale(1.05);
         }
         
@@ -299,7 +312,7 @@
             font-size: 17px;
             color: var(--textColor);
             font-weight: 500;
-            border: 2px solid var(--purple);
+            border: 2px solid var(--pink-primary);
             border-radius: 6px;
             padding: 6px 10px;
             outline: none;
@@ -309,7 +322,7 @@
         
         .task-item.completed .task-text {
             text-decoration: line-through;
-            color: #888;
+            color: #a9a2b8;
             opacity: 0.8;
         }
         
@@ -319,7 +332,7 @@
         }
         
         .task-item.completed {
-            background-color: rgba(240, 240, 240, 0.3);
+            background-color: rgba(255, 214, 229, 0.5);
             border-radius: 8px;
             padding: 16px 12px;
             margin: 4px 0;
@@ -348,20 +361,20 @@
         }
         
         .edit-btn {
-            color: var(--purple);
+            color: var(--pink-primary);
         }
         
         .delete-btn {
-            color: #ff6b6b;
+            color: #ff4d6d;
         }
         
         .edit-btn:hover {
-            background-color: rgba(108, 99, 255, 0.1);
+            background-color: rgba(255, 107, 157, 0.1);
             transform: scale(1.1);
         }
         
         .delete-btn:hover {
-            background-color: rgba(255, 107, 107, 0.1);
+            background-color: rgba(255, 77, 109, 0.1);
             transform: scale(1.1);
         }
         
@@ -380,7 +393,7 @@
             bottom: 10px;
             right: 25px;
             font-size: 14px;
-            color: var(--teal);
+            color: var(--pink-accent);
             font-weight: 600;
             opacity: 0;
             transform: translateY(10px);
@@ -403,7 +416,7 @@
         .empty-state i {
             font-size: 48px;
             margin-bottom: 15px;
-            color: #ddd;
+            color: var(--pink-secondary);
         }
         
         .tasks-container::-webkit-scrollbar {
@@ -411,17 +424,17 @@
         }
         
         .tasks-container::-webkit-scrollbar-track {
-            background: var(--lightGray);
+            background: var(--pink-light);
             border-radius: 10px;
         }
         
         .tasks-container::-webkit-scrollbar-thumb {
-            background: #ccc;
+            background: var(--pink-secondary);
             border-radius: 10px;
         }
         
         .tasks-container::-webkit-scrollbar-thumb:hover {
-            background: #aaa;
+            background: var(--pink-accent);
         }
         
         @media (max-width: 480px) {
